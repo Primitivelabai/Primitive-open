@@ -87,6 +87,10 @@ npx skills add Primitivelabai/Primitive-open
 
 On the trap bench, runs that dodged the trap went from 23/63 without the skills to 60/63 with them. That is a model-level comparison: each skill is given to the model in its prompt, and two blind judges score the answer. Native agent execution, where an agent must load the skill itself and act with real tools, is the next bench. Every case, answer and score is published in [agentproof/bench](agentproof/bench).
 
+## Genesis seed
+
+[Primitive Genesis](genesis) maps the next public components: extension holons, Keys, Restills runtime, Taste Lab and distributed holon/Ohio integration, alongside agentproof, replay and handoff. Run its dependency-free catalog checker to see the source pins and outstanding work. This is a release map and validation tool; it does not install or start a distributed runtime.
+
 ## Help us improve the evidence
 
 Found an error, reproduced a result on a new machine, or identified a limitation? That is a useful contribution.
@@ -100,3 +104,4 @@ Found an error, reproduced a result on a new machine, or identified a limitation
 Repository material is available under the [Apache License 2.0](LICENSE), subject to any explicit notices in individual components. External datasets and third-party material retain their own terms.
 
 <p align="center"><sub>Primitive Labs · Australia · Open by evidence, not by assertion.</sub></p>
+
