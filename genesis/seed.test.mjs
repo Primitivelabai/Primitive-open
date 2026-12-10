@@ -32,9 +32,10 @@ test("only a pinned public reference with a relative path is accepted", () => {
   entry.source.path="agentproof";entry.source.revision="main";assert.throws(()=>inspectSeed(m));
   entry.source.revision="a".repeat(40);entry.source.repository="https://user:password@github.com/Primitivelabai/Primitive-open";assert.throws(()=>inspectSeed(m));
 });
-test("the shipped catalog names all five requested integration components", async () => {
+test("the shipped catalog names the clarified holon extensions and runtime components", async () => {
   const catalog=JSON.parse(await readFile(new URL("catalog.json",import.meta.url),"utf8"));
   const result=inspectSeed(catalog);
-  for(const id of ["extension-holon","keys","restills-runtime","taste-lab","distributed-holon-ohio"]) assert.ok(result.order.includes(id));
+  for(const id of ["keys","labs","paper","restills-runtime","taste-lab","distributed-holon-ohio"]) assert.ok(result.order.includes(id));
   assert.equal(result.runtimeReady,false);
+  assert.ok(!result.order.includes("extension-holon"));
 });

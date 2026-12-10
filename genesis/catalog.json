@@ -42,17 +42,22 @@
       ]
     },
     {
-      "id": "extension-holon",
-      "description": "Existing extension/holon setup to locate, pin and package for public release.",
+      "id": "labs",
+      "description": "Labs holon extension: inspect experiments, configure runs and review evidence.",
       "status": "source-required",
       "source": null,
-      "dependsOn": [
-        "keys"
-      ]
+      "dependsOn": []
     },
     {
       "id": "keys",
-      "description": "Existing Keys integration to locate and package around the Pass credential broker.",
+      "description": "Keys holon extension: brokered credential access and scoped connections through Pass.",
+      "status": "source-required",
+      "source": null,
+      "dependsOn": []
+    },
+    {
+      "id": "paper",
+      "description": "Paper holon extension: shared documents and artefacts through the existing Paper application.",
       "status": "source-required",
       "source": null,
       "dependsOn": []
@@ -80,7 +85,9 @@
       "status": "proposed",
       "source": null,
       "dependsOn": [
-        "extension-holon",
+        "keys",
+        "labs",
+        "paper",
         "restills-runtime",
         "ohio-reference"
       ]

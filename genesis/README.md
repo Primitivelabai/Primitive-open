@@ -23,11 +23,14 @@ The command validates the catalog structure, source-pin syntax and dependency gr
 | [agentproof](../agentproof) | Agent skills and reproducible evaluation cases | Existing public reference; standalone packaging proposed |
 | primitive-replay | Show incremental computation beside an exact baseline | Proposed release |
 | primitive-handoff | Carry project state between agents with provenance | Proposed release |
-| extension-holon | Browser-side setup, capture and bounded agent connections | Exact implementation source required |
-| keys | Integration with the Pass broker and scoped credential use | Exact implementation source required; no secrets in this repository |
+| labs | Holon extension for experiments, run controls and evidence review | Exact extension integration source required |
+| keys | Holon extension for Pass-brokered credential use and scoped connections | Exact extension integration source required; no secrets in this repository |
+| paper | Holon extension for shared documents and artefacts using the existing Paper application | Exact extension integration source required |
 | restills-runtime | Execution placement, bounded jobs, cancellation and receipts | Exact implementation source required |
 | taste-lab | Inspectable, editable personal design preferences | Exact implementation source required |
 | distributed-holon-ohio | Compose workers and independently check their evidence | Proposed integration; [public Ohio research](../research/ohio-weighted-quotients-2026-11-17) is a reference |
+
+**Holon extensions are Keys, Labs and Paper.** Restills is the execution runtime; taste-lab is personalisation; the distributed holon/Ohio work composes the system. These are general application extensions, not a browser-extension project. The pending source is the exact holon integration, not a claim that the underlying Paper or Pass application is absent.
 
 These are release units, not a replacement identity model. Existing applications retain their own records, grants and execution authority. A catalog entry never grants permission.
 

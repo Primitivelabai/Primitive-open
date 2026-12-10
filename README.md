@@ -89,7 +89,7 @@ On the trap bench, runs that dodged the trap went from 23/63 without the skills 
 
 ## Genesis seed
 
-[Primitive Genesis](genesis) maps the next public components: extension holons, Keys, Restills runtime, Taste Lab and distributed holon/Ohio integration, alongside agentproof, replay and handoff. Run its dependency-free catalog checker to see the source pins and outstanding work. This is a release map and validation tool; it does not install or start a distributed runtime.
+[Primitive Genesis](genesis) maps the next public components: the Keys, Labs and Paper holon extensions, Restills runtime, Taste Lab and distributed holon/Ohio integration, alongside agentproof, replay and handoff. Run its dependency-free catalog checker to see the source pins and outstanding work. This is a release map and validation tool; it does not install or start a distributed runtime.
 
 ## Help us improve the evidence
 
