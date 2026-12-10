@@ -1,0 +1,96 @@
+{
+  "schema": "primitive.genesis-catalog/v1",
+  "components": [
+    {
+      "id": "agentproof",
+      "description": "Existing agent skills and published evaluation cases.",
+      "status": "reference",
+      "source": {
+        "repository": "https://github.com/Primitivelabai/Primitive-open",
+        "revision": "18f9b832afa14bba45be1fef08817dae7d662dfe",
+        "path": "agentproof"
+      },
+      "dependsOn": []
+    },
+    {
+      "id": "ohio-reference",
+      "description": "Existing weighted-quotient research and reproduction instructions.",
+      "status": "reference",
+      "source": {
+        "repository": "https://github.com/Primitivelabai/Primitive-open",
+        "revision": "18f9b832afa14bba45be1fef08817dae7d662dfe",
+        "path": "research/ohio-weighted-quotients-2026-11-17"
+      },
+      "dependsOn": []
+    },
+    {
+      "id": "primitive-replay",
+      "description": "Proposed approachable incremental-computation demo with an exact reference comparison.",
+      "status": "proposed",
+      "source": null,
+      "dependsOn": [
+        "ohio-reference"
+      ]
+    },
+    {
+      "id": "primitive-handoff",
+      "description": "Proposed portable project checkpoints with source and result provenance.",
+      "status": "proposed",
+      "source": null,
+      "dependsOn": [
+        "agentproof"
+      ]
+    },
+    {
+      "id": "labs",
+      "description": "Labs holon extension: inspect experiments, configure runs and review evidence.",
+      "status": "source-required",
+      "source": null,
+      "dependsOn": []
+    },
+    {
+      "id": "keys",
+      "description": "Keys holon extension: brokered credential access and scoped connections through Pass.",
+      "status": "source-required",
+      "source": null,
+      "dependsOn": []
+    },
+    {
+      "id": "paper",
+      "description": "Paper holon extension: shared documents and artefacts through the existing Paper application.",
+      "status": "source-required",
+      "source": null,
+      "dependsOn": []
+    },
+    {
+      "id": "restills-runtime",
+      "description": "Existing Restills execution runtime to locate, pin and qualify.",
+      "status": "source-required",
+      "source": null,
+      "dependsOn": [
+        "keys",
+        "primitive-handoff"
+      ]
+    },
+    {
+      "id": "taste-lab",
+      "description": "Existing Taste Lab source to locate and package with private, editable preferences.",
+      "status": "source-required",
+      "source": null,
+      "dependsOn": []
+    },
+    {
+      "id": "distributed-holon-ohio",
+      "description": "Proposed distributed composition of bounded workers and Ohio evidence checks.",
+      "status": "proposed",
+      "source": null,
+      "dependsOn": [
+        "keys",
+        "labs",
+        "paper",
+        "restills-runtime",
+        "ohio-reference"
+      ]
+    }
+  ]
+}
