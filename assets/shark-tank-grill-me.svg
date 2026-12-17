@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 52" width="400" height="260" shape-rendering="crispEdges">
+  <title>Shark Tank Grill Me</title>
+  <desc>A blue pixel shark swimming right with a red editing pencil in its teeth.</desc>
+  <path fill="#52c9d5" d="M61 10h2v2h-2zM67 3h4v1h-4zM66 4h1v4h-1zM71 4h1v4h-1zM67 8h4v1h-4zM9 34h2v2H9zM15 39h3v1h-3zM4 18h7v1H4zM1 21h5v1H1z"/>
+  <g fill="#102941">
+    <path d="M3 8h5v2h4v2h3v3h3v3h4v-2h6v-2h5v-4h-1V6h-2V2h6v1h4v2h4v3h3v3h2v3h8v1h5v2h5v2h4v2h3v2h2v5h-3v2h-4v4h-3v2h-4v2h-6v2H39v2h-3v2h-4v2h-7v-4h2v-4h2v-3h-5v-2h-4v-2h-4v2h-3v2H8v-4h2v-4h1v-5H9v-4H7v-4H5v-3H3z"/>
+    <path fill="#2875a4" d="M7 11h1v1h4v2h2v3h2v3h6v-2h6v-2h7v-6h-1V6h-1V4h3v1h4v2h3v3h2v3h2v3h10v1h5v2h5v2h4v2h2v2h1v2H61v2h-9v2H33v-1H22v-2h-7v2h-2v2h-2v-1h1v-4h1v-6h-2v-4H9v-4H7z"/>
+    <path fill="#51b6d4" d="M18 21h5v-2h6v-2h9v-1h8v1h11v1h5v2h5v2h4v2h2v2H56v1H43v2H29v-2h-7v-2h-4z"/>
+    <path fill="#9ce7ec" d="M29 17h8v1h-8zM23 19h6v1h-6zM36 6h3v1h-3zM39 8h3v1h-3zM48 17h8v1h-8z"/>
+    <path fill="#daf7f4" d="M18 27h5v1h6v1h5v1h8v-2h9v-2h8v1h-5v3h2v2h3v1h7v1h-4v2h-6v2H39v-3h-7v-2h-8v-2h-4v-2h-2z"/>
+    <path fill="#fff" d="M44 30h8v2h3v2h4v1h-4v1H43z"/>
+    <path d="M52 19h5v1h1v5h-1v1h-5v-1h-1v-5h1zM69 23h2v1h-2zM39 22h1v4h-1zM42 21h1v5h-1zM45 21h1v4h-1zM33 30h9v4h-2v4h-2v2h-4v-4h-3z"/>
+    <path fill="#fff" d="M53 20h2v2h-2zM56 24h1v1h-1z"/>
+    <path fill="#2875a4" d="M34 30h6v3h-2v4h-2v3h-3v2h-4v1h-1v-1h1v-4h2v-4h2v-2h1z"/>
+    <path fill="#51b6d4" d="M34 30h5v1h-4v2h-2v-1h1z"/>
+    <path d="M51 27h2v2h3v1h6v3h-6v-1h-2v-1h-2v-2h-1z"/>
+    <g transform="translate(-5 -2)"><path d="M46 42h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h3v-2h4v2h2v3h-2v2h-3v2h-3v2h-3v2h-3v2h-3v2h-3v2h-4v1h-7v-2h1z"/>
+    <path fill="#ff6852" d="M53 41h2v-2h3v-2h3v-2h3v-2h3v-2h2v2h-1v2h-3v2h-3v2h-3v2h-3v2h-3z"/>
+    <path fill="#ffbaa0" d="M70 29h2v-1h1v1h1v2h-2v1h-1v-1h-1z"/>
+    <path fill="#ffdb90" d="M49 43h1v-1h2v2h-3zM67 30h2v1h1v2h-1v-1h-2z"/>
+    </g><path fill="#fff" d="M58 30h3v1h-1v2h-1v-1h-1zM63 27h3v1h-1v2h-1v-1h-1z"/>
+  </g>
+</svg>
